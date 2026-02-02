@@ -1,11 +1,11 @@
 {
-  "name": "moneybird-mcp-server",
-  "version": "0.6.5",
+  "name": "@iflow-mcp/vanderheijden86_moneybird-mcp-server",
+  "version": "0.6.6",
   "description": "moneybird mcp server",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "moneybird-mcp-server": "dist/index.js"
+    "iflow-mcp-vanderheijden86-moneybird-mcp-server": "dist/index.js"
   },
   "scripts": {
     "test": "test",
